@@ -1,4 +1,4 @@
-# Trader Joe's route
+# Trader Joe's route builder
 
 Sorts a grocery list into walking order for the Long Island City Trader Joe's (store 565), so you pick things up in one pass from the entrance to the registers.
 
